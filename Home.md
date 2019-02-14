@@ -1,6 +1,8 @@
 # About PiAvSwitchController
 
-PiAvSwitchController was created to help retro gamers who use professional AV matrix switches and monitors handle setting these devices to the right channels and ties when getting ready to game. An sample setup may contain several game consoles connected to an Extron Crosspoint matrix switch that routes output to a Sony BVM or PVM series mointor. These setups can require lots of tie changes (if all console audio needs to go to just one output that may not be the same video output) on the switch, and selecting the right channel on the monitor.
+PiAvSwitchController was created to help retro gamers who use professional AV matrix switches and monitors by handling the setup of these devices to the right channels and ties when getting ready to game.
+
+An sample setup may contain several game consoles connected to an Extron Crosspoint matrix switch that routes output to a Sony BVM or PVM series mointor. These setups can require lots of tie changes (if all console audio needs to go to just one output that may not be the same video output) on the switch, and selecting the right channel on the monitor.
 
 ## Installation
 
