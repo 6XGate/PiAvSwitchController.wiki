@@ -6,7 +6,25 @@ An sample setup may contain several game consoles connected to an Extron Crosspo
 
 ## Installation
 
-Though this is designed for Raspian out of the box, it still requires one additional library.  You can install it by running `sudo apt install python3-pil.imagetk`
+Installation is fairly straight forward. After setting up your Raspberry Pi with Raspian, you will need to open a terminal.  Once the terminal is open, you must first install the dependencies for **PiAvSwitchController**.
+
+- `sudo apt install python3-pil.imagetk -y`
+
+After the dependencies are installed, you will need to clone the project somewhere in your home directory (displayed as `~` on the shell prompt). The latest release can always be clone from the master branch.
+
+- `git clone https://github.com/6XGate/PiAvSwitchController.git PiAvSwitchController`
+
+You can also get the latest updates by entering the **PiAvSwitchController** directory and pulling the latest changes.
+
+- `git pull origin --prune`
+
+> TODO: How setup **PiAvSwitchController** to run automatically.
+
+# Setup
+
+How you setup up **PiAvSwitchController** with a Raspberry Pi will mostly personal preference but, you must have a touchscreen attached to the Raspberry Pi.  I would recommend the official touchscreen.  You will likely also want a case for your setup that can hold both the Raspberry Pi and the touchscreen.  For that, I would recommend the _SmartPi Touch_ if you are using the official touchscreen.
+
+You will also need some additional devices to connect you Raspbeery Pi to the swtiches and monitors.  You will need to read the setup documentation for the device from {{TODO: Switches Monitors}}
 
 # Configuration
 
