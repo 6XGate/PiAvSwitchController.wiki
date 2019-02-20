@@ -18,7 +18,7 @@ You can also get the latest updates by entering the **PiAvSwitchController** dir
 
 - `git pull origin --prune`
 
-> TODO: How setup **PiAvSwitchController** to run automatically.
+> TODO: How setup **PiAvSwitchController** to run automatically on boot-up.
 
 # Setup
 
@@ -28,6 +28,9 @@ You will also need some additional devices to connect you Raspbeery Pi to the sw
 
 # Configuration
 
-Configuration of the program is handled by a JSON based configuration file that is stored within the program data itself.
+Configuration of the program is handled by a JSON based configuration file that is stored within the program data itself.  It must be placed in the `config` directory under the main directory containing the program `piavswictrl.py`.
 
-> Coming soon
+The configuration file is separated into three different sections.
+
+- [Switches](./Switches-Configuration); under `switches`, an object that describes the switches and monitor to be controlled.
+- [Devices](./Devices-Configuration); under `devices`, an array that lists the devices connected to the switches and monitor.
