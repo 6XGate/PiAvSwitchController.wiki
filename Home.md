@@ -24,7 +24,7 @@ You can also get the latest updates by entering the **PiAvSwitchController** dir
 
 How you setup up **PiAvSwitchController** with a Raspberry Pi will mostly personal preference but, you must have a touchscreen attached to the Raspberry Pi.  I would recommend the official touchscreen.  You will likely also want a case for your setup that can hold both the Raspberry Pi and the touchscreen.  For that, I would recommend the _SmartPi Touch_ if you are using the official touchscreen.
 
-You will also need some additional devices to connect you Raspbeery Pi to the swtiches and monitors.  You will need to read the setup documentation for the device from [Switches and Monitors](../Switches-and-Monitors)
+You will also need some additional devices to connect you Raspbeery Pi to the swtiches and monitors.  You will need to read the setup documentation for the device from [Switches and Monitors](./Switches-and-Monitors)
 
 # Configuration
 
