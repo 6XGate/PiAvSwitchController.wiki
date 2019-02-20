@@ -1,4 +1,4 @@
-The `switches` sections of the configuration files contains key-value-pairs that identify the switches and monitor to be controlled.  Each key is used to identify the switch or monitor when defining input and output ties for a device in the `devices` section.
+The `switches` sections of the configuration files contains key-value-pairs that identify the switches and monitor to be controlled.  Each key is used to identify the switch or monitor when defining input and output ties for a device in the [`devices`](./Devices-Configuration) section.
 
 For more information on supported switches and monitors, see [Switches and Monitors](./Switches-and-Monitors)
 
