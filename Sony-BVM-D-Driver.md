@@ -8,6 +8,7 @@ The Sony BVM-D driver can control any Sony BVM D-series monitor over RS-485.  Yo
 
 ```js
 "$id": {
+    "title": "$title",
     "driver": "sony-bvm-d",
     "config": {
         "tty": "$devicePath"
@@ -16,4 +17,5 @@ The Sony BVM-D driver can control any Sony BVM D-series monitor over RS-485.  Yo
 ```
 
 - `$id`: The ID under which the monitor will be referenced when defining ties.
+- `$title`: A optional title for the monitor.
 - `$devicePath`: The path to the virtual or actual COM port.
