@@ -5,7 +5,7 @@ The Extron SIS driver can control any device using the Extron SIS protocol over 
 ```js
 "$id": {
     "title": "$title",
-    "driver": "sony-bvm-d",
+    "driver": "extron",
     "config": {
         "maxInputs": $maximumInputs,
         "maxOutputs": $maximumOutputs,
