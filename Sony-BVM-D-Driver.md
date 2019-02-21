@@ -6,11 +6,11 @@ To connect a USB-to-RS485 to the DE-9 connector on the BVM, you will more than l
 
 If your adapter has a break out, you will simply need to create a cable with a DE-9 break-out on one end and the other connected to the RS-485 break out.
 
-[[./images/adapter-one-ended.svg]]
+[[https://raw.githubusercontent.com/wiki/6XGate/PiAvSwitchController/images/adapter-one-ended.svg]]
 
 If your adapter has a DE-9 connector, you will need to create a cable with DE-9 connector on both ends.
 
-[[./images/adapter-two-ended.svg]]
+[[https://raw.githubusercontent.com/wiki/6XGate/PiAvSwitchController/images/adapter-two-ended.svg]]
 
 > TODO: Adapter cable information
 
