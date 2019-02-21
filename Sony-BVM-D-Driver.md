@@ -26,11 +26,9 @@ The wiring is pretty straight forward.  If your adapter only has a single ground
 - Pin 4, [[https://raw.githubusercontent.com/wiki/6XGate/PiAvSwitchController/images/wire-green.svg]] to **T GND**
 - Pin 5, _Not connected_.
 - Pin 6, [[https://raw.githubusercontent.com/wiki/6XGate/PiAvSwitchController/images/wire-green-stripe.svg]] to **R GND**
-- Pin 7, [[https://raw.githubusercontent.com/wiki/6XGate/PiAvSwitchController/images/wire-orange.svg]] to **RXD+-**
+- Pin 7, [[https://raw.githubusercontent.com/wiki/6XGate/PiAvSwitchController/images/wire-orange.svg]] to **RXD+**
 - Pin 8, [[https://raw.githubusercontent.com/wiki/6XGate/PiAvSwitchController/images/wire-blue-stripe.svg]] to **T/R-**
 - Pin 9, _Not connected_
-
-> TODO: Adapter cable information
 
 # Configuration
 
