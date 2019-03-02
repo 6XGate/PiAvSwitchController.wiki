@@ -6,27 +6,13 @@ An sample setup may contain several game consoles connected to an Extron Crosspo
 
 ## Installation
 
-### Requirements
+Installation is fairly straight forward. After setting up your Raspberry Pi with Raspian, you will need to open a terminal and clone program from [GitHub](https://github.com/6XGate/PiAvSwitchController).  You will want to clone it somewhere in your home directory (displayed as `~` on the shell prompt). The latest release can always be clone from the master branch.
 
-Installation is fairly straight forward. After setting up your Raspberry Pi with Raspian, you will need to open a terminal.  Once the terminal is open, you must first install the dependencies for **PiAvSwitchController**.
-
-- `sudo apt install python3-pil.imagetk -y`
-
-### Pi A/A Switch Controller
-
-After the dependencies are installed, you will need to clone the project somewhere in your home directory (displayed as `~` on the shell prompt). The latest release can always be clone from the master branch.
-
-- `git clone https://github.com/6XGate/PiAvSwitchController.git PiAvSwitchController`
+- `cd ~ ; git clone https://github.com/6XGate/PiAvSwitchController.git PiAvSwitchController`
 
 You can also get the latest updates by entering the **PiAvSwitchController** directory and pulling the latest changes.
 
-- `git pull origin --prune`
-
-### Automatic Start on Boot
-
-To start the software after the system is fully booted, you will first need to copy the `piavswictrl.desktop` file from `extras` into `~/config/autostart/`. After you copy the file, you will need to update some fields in the file. Open the file and change the line starting with `Exec`, replacing _`$InstallLocation`_ with the path to the directory where **PiAvSwitchController** is cloned,  to read as follows:
-
-> `Exec=/usr/bin/env python3 $InstallLocation/piavswictrl.py`
+- `cd ~/PiAvSwitchController ; git pull origin --prune`
 
 ## Setup
 
