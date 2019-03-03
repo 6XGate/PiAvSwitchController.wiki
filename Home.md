@@ -28,3 +28,11 @@ The configuration file is separated into three different sections.
 
 - [Switches](./Switches-Configuration); under `switches`, an object that describes the switches and monitor to be controlled.
 - [Devices](./Devices-Configuration); under `devices`, an array that lists the devices connected to the switches and monitor.
+
+## First Run
+
+Once you've install the program and set it up, you will need to run it at least once. From an open terminal, go to where you cloned the program and run it:
+
+- `cd ~/PiAvSwitchController ; ./piavswictrl.py &
+
+Once it starts, it will install any necessary dependencies, which may require your system password, and ask if you to automatically start it with your Raspberry Pi. After that, you are good to go.
