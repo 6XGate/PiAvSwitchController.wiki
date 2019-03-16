@@ -1,3 +1,5 @@
+**NOTE: This driver is Experimental.**
+
 The Tesla-Smart driver can control any Tesla-Smart device over RS-232.  You will need a USB-to-RS232 adapter or cable, or a network connection.
 
 # Configuration
