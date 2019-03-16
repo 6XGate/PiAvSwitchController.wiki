@@ -1,4 +1,4 @@
-The Extron SIS driver can control any device using the Extron SIS protocol over RS-232.  You will need a USB-to-RS232 adapter or cable, or a network connection.
+The Extron SIS driver can control any device using the Extron SIS protocol over RS-232 or Ethernet.  You will need a USB-to-RS232 adapter or cable, or a network connection.
 
 # Configuration
 
@@ -24,7 +24,7 @@ The Extron SIS driver can control any device using the Extron SIS protocol over 
 
 # Using LAN
 
-The driver does not support password protected switches. For security, it is best to directly connect the switch and the Raspberry Pi together via a CAT5 or better cable, and set the static address for the Ethernet interface, and reset the Extron switch to factory condition
+The driver does not support password protected switches. For security, it is best to directly connect the switch and the Raspberry Pi together via a CAT5 or better cable, and set the static address for the Ethernet interface, and reset the Extron switch to factory condition.
 
 ## Static IP
 
